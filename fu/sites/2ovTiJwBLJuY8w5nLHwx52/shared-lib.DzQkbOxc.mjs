@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.CsN_8e7u.mjs";function t(e,t){return{description:`Drizi Mohamed is a film director in Algeria. Commercials, brand films and short films: 28 projects for 12 clients in four years.`,favicon:`${globalThis.location.origin}/fu/assets/5QA1I8ZdMFulRdEyL6udS4RpxA.png`,robots:`max-image-preview:large`,socialImage:`${globalThis.location.origin}/fu/assets/Gs0NLqw5S0K8ORACni81KTR6zAM.png`,title:`Drizi Mohamed | Film director in Algeria`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
+//# sourceMappingURL=shared-lib.DzQkbOxc.mjs.map

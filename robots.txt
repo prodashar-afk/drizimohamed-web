@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drizimohamed.com/sitemap.xml
